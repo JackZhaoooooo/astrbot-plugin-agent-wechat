@@ -1,0 +1,8 @@
+name: astrbot_plugin_agent_wechat
+version: 0.1.0
+author: AstrBot Community
+description: 通过agent-wechat接入个人微信，让AstrBot成为你的微信AI助手
+homepage: https://github.com/thisnick/agent-wechat
+support_platforms:
+  - agent_wechat
+astrbot_version: ">=4.0.0"
